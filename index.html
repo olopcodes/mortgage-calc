@@ -1,61 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Mortgage repayment calculator</title>
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./assets/images/favicon-32x32.png"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <title>Frontend Mentor | Mortgage repayment calculator</title>
+    </head>
+    <body>
+        <div class="calculator">
+            <form id="form" class="calculator-form">
+                <div class="form-header">
+                    <h1>Mortgage Calculator</h1>
+                    <button id="clear" class="btn">clear all</button>
+                </div>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+                <div class="input-group">
+                    <label class="form-label" for="amount"
+                        >Mortgage Amount</label
+                    >
+                    <input
+                        id="amount"
+                        name="amount"
+                        class="form-input"
+                        type="text"
+                        placeholder="500,000"
+                    />
+                </div>
 
-  Mortgage Calculator
-  Clear All
+                <div class="input-group">
+                    <label class="form-label" for="term">Mortgage Term</label>
+                    <input type="text" placeholder="30" />
+                </div>
 
-  Mortgage Amount
+                <div class="input-group">
+                    <label for="term">Interest Rate</label>
+                    <input type="text" placeholder="6.15" />
+                </div>
 
-  Mortgage Term
+                <div class="">
+                    <p class="form-label">Mortgage Type</p>
+                    <div class="input-group">
+                        <input type="radio" name="type" id="" />
+                        <label for="type">Repayment</label>
+                    </div>
 
-  Interest Rate
+                    <div class="input-group">
+                        <input type="radio" name="type" id="" />
+                        <label for="type">Interest Only</label>
+                    </div>
+                </div>
 
-  Mortgage Type
-  Repayment
-  Interest Only
+                <button class="btn-submit">Calculate Repayments</button>
+            </form>
+            <div class="calculator-result"></div>
+        </div>
+        <!-- Mortgage Calculator Clear All Mortgage Amount Mortgage Term Interest
+        Rate Mortgage Type Repayment Interest Only Calculate Repayments -->
 
-  Calculate Repayments
+        <!-- Empty results start -->
 
-  <!-- Empty results start -->
+        <!-- Results shown here Complete the form and click “calculate repayments” to
+        see what your monthly repayments would be. -->
 
-  Results shown here
+        <!-- Empty results end -->
 
-  Complete the form and click “calculate repayments” to see what 
-  your monthly repayments would be.
+        <!-- Completed results start -->
 
-  <!-- Empty results end -->
+        <!-- Your results Your results are shown below based on the information you
+        provided. To adjust the results, edit the form and click “calculate
+        repayments” again. Your monthly repayments Total you'll repay over the
+        term -->
 
-  <!-- Completed results start -->
+        <!-- Completed results end -->
 
-  Your results
-
-  Your results are shown below based on the information you provided. 
-  To adjust the results, edit the form and click “calculate repayments” again.
-
-  Your monthly repayments
-
-  Total you'll repay over the term
-
-  <!-- Completed results end -->
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+        <footer class="attribution">
+            Challenge by
+            <a href="https://www.frontendmentor.io?ref=challenge"
+                >Frontend Mentor</a
+            >. Coded by <a href="#">olopcodes</a>.
+        </footer>
+    </body>
 </html>
